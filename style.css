@@ -1,0 +1,90 @@
+*{
+  margin: 0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+body{
+background-color: rgb(68, 93, 234);
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+}
+
+.container{
+height: 100px;
+width: 100px;
+border:2px solid white;
+}
+
+.container > div {
+ position: absolute;
+ width: 200px;
+ height: 200px;
+ border-radius: 50%;
+ bottom: 100%; 
+ 
+}
+
+#top, #bottom,
+#right, #left{
+position: relative;
+  
+}
+/*Cercle de haut*/
+#top {
+ background: linear-gradient(to top, transparent 50%, #ffffff 50%);
+ left: -1px;
+ bottom: 300px;
+}
+/*Cercle du droite*/
+#right {
+  background: linear-gradient(to right, transparent 50%, #ffffff 50%);
+  margin-top:-300px;
+  right: 10px;
+  bottom: 300px;
+}
+/*Cercle de bas*/
+#bottom {
+  background: linear-gradient(to bottom, transparent 50%, #ffffff 50%);
+  right: 100px;
+  bottom: 405px;
+}
+
+/*Circle du gauche*/
+#left {
+  background: linear-gradient(to left, transparent 50%, #ffffff 50%);
+  top: -100px;
+  left: -100px;
+}
+
+/*fromat des écrans smartphone et tablet*/
+@media (max-width: 768px) {
+  .container > div
+   {
+    width: 25vw;
+    height: 25vw;
+    border-width: 0.5vw;
+  }
+    #top {
+    left: -1px;
+    bottom: 250px;
+  }
+
+  #right {
+    margin-top: -250px;
+    right: 10px;
+    bottom: 250px;
+  }
+
+  #bottom {
+    right: 100px;
+    bottom: 350px;
+  }
+
+  #left {
+    top: -80px;
+    left: -80px;
+  }
+}
